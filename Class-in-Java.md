@@ -10,7 +10,7 @@ A class in Java can contain:
 
 Syntax to declare a class:
 
-`    class <class_name>{  `
-        `field;  `
-        `method;  `
-    `}  `
+    class <class_name>{  
+        field;  
+        method;  
+    }    
