@@ -1,3 +1,6 @@
+
+![Java OOP System](https://static.javatpoint.com/images/java-oops.png)
+
 Object - Any entity that has state and behavior
 Class - Collection of objects
 Inheritance - When one object acquires all the properties and behaviors of a parent object
@@ -7,9 +10,12 @@ Encapsulation - A java class is the example of encapsulation. Java bean is the f
 
 Coupling - If a class has the details information of another class, there is strong coupling. In Java, we use private, protected, and public modifiers to display the visibility level of a class, method, and field. You can use interfaces for the weaker coupling because there is no concrete implementation.
 Cohesion - A single well-defined task is done by a highly cohesive method. The weakly cohesive method will split the task into separate parts.
-Association
-Aggregation
-Composition
+Association - the relationship between the objects.
+*   One to One
+    One to Many
+    Many to One, and
+    Many to Many
+Aggregation - a way to achieve Association. Aggregation represents the relationship where one object contains other objects as a part of its state. It represents the weak relationship between objects. It is also termed as a has-a relationship in Java. Like, inheritance represents the is-a relationship. It is another way to reuse objects.
+Composition - also a way to achieve Association. The composition represents the relationship where one object contains other objects as a part of its state. There is a strong relationship between the containing object and the dependent object. It is the state where containing objects do not have an independent existence. If you delete the parent object, all the child objects will be deleted automatically. 
 
-![Java OOP System](https://static.javatpoint.com/images/java-oops.png)
 
