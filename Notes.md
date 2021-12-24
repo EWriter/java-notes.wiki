@@ -18,4 +18,4 @@ what is extends vs implements with regards to abstract classes, interface, and i
 
 customize the launch of the geany console window
 
-
+study eclipse features to find out what to add to geany
