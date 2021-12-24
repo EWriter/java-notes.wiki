@@ -6,3 +6,10 @@ what is a superclass
 
 research the different types of streams
 
+create an explainer or cheatsheet for Oracle's Javadoc style including 
+All Implemented Interfaces:
+Direct Known Subclasses:
+https://docs.oracle.com/javase/7/docs/api/java/io/InputStream.html
+
+
+
