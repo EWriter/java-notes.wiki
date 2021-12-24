@@ -11,5 +11,9 @@ All Implemented Interfaces:
 Direct Known Subclasses:
 https://docs.oracle.com/javase/7/docs/api/java/io/InputStream.html
 
+what is a "Field Detail" as in System.in
+https://docs.oracle.com/javase/7/docs/api/java/lang/System.html
+
+
 
 
