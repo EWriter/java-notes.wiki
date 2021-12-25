@@ -1,3 +1,40 @@
+Class - the blueprint from which individual objects(instances of objects) are created.
+    Fields - represent the object's state
+    Methods - define its interaction with the outside world. Methods form the object's interface with the outside world;
+
+Different kinds of objects often have a certain amount in common with each other. Yet each also defines additional features that make them different. Object-oriented programming allows classes to inherit commonly used state and behavior from other classes.
+
+inherit - Object-oriented programming allows classes to inherit commonly used state and behavior from other classes.
+
+superclass - parent class. each class can only have one direct(?) superclass. a superclass can have unlimited subclasses
+
+subclass - child class
+
+extends - keyword used to create a subclass
+class MountainBike extends Bicycle {
+
+    // new fields and methods defining 
+    // a mountain bike would go here
+
+}
+
+This gives MountainBike all the same fields and methods as Bicycle, yet allows its code to focus exclusively on the features that make it unique. However, you must take care to properly document the state and behavior that each superclass defines, since that code will not appear in the source file of each subclass.
+
+implements
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ![Java OOP System](https://static.javatpoint.com/images/java-oops.png)
 
