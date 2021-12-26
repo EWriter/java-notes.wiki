@@ -1,3 +1,7 @@
+perhaps interesting article on java tools
+https://www.guru99.com/java-tools.html
+
+
 * An abstract class hides the implementation? An abstract class implements an interface?
 
 move answeered and unanswered questions from DiagonalDifference to this wiki
